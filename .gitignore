@@ -1,7 +1,7 @@
 terraform.tfvars
 terraform.tfstate
 terraform.tfstate.backup
-*.tf
+
 
 # Local .terraform directories (downloaded providers/modules)
 **/.terraform/*

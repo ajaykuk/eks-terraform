@@ -1,0 +1,19 @@
+terraform.tfvars
+terraform.tfstate
+terraform.tfstate.backup
+*.tf
+
+# Local .terraform directories (downloaded providers/modules)
+**/.terraform/*
+
+# State files (contain sensitive data in plain text)
+*.tfstate
+*.tfstate.*
+
+# Variable files (may contain secrets or personal settings)
+*.tfvars
+*.tfvars.json
+
+# Crash log files
+crash.log
+crash.*.log
